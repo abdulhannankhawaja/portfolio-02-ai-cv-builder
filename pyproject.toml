@@ -1,0 +1,15 @@
+[project]
+name = "ai-cv-builder-optimizer"
+version = "0.1.0"
+description = "Multi-agent AI CV Builder & Optimizer with independent fact verification, ATS scoring, guardrails, and measured evaluation."
+requires-python = ">=3.12"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-q --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
