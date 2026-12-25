@@ -12,7 +12,7 @@ Uses PyMuPDF (`fitz`) to:
 
 from __future__ import annotations
 
-import fitz  # PyMuPDF
+import pymupdf as fitz  # PyMuPDF
 
 from app.config import get_settings
 from app.guardrails import GuardrailError, redact_pii
