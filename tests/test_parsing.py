@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from io import BytesIO
 
-import fitz
+import pymupdf as fitz
 import pytest
 from docx import Document
 from docx.oxml import OxmlElement
